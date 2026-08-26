@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potato Leaf Disease Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="icon">🥔</div>
+            <h1>Potato Leaf Disease Classifier</h1>
+            <p class="subtitle">Upload a photo of a potato leaf to detect disease</p>
+
+            <form action="/predict" method="post" enctype="multipart/form-data">
+                <div class="upload-box">
+                    <input type="file" name="file" id="file" accept="image/*" required>
+                    <label for="file">
+                        <span class="upload-icon">📁</span>
+                        <span id="file-label">Click to choose an image</span>
+                    </label>
+                </div>
+                <button type="submit">Analyze Leaf</button>
+            </form>
+
+            <div class="classes">
+                <p>Detects: <strong>Early Blight</strong> · <strong>Late Blight</strong> · <strong>Healthy</strong></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - Potato Leaf Disease Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="icon">🥔</div>
+            <h1>Analysis Result</h1>
+
+            <div class="result-box {% if disease == 'Healthy' %}healthy{% else %}diseased{% endif %}">
+                <h2>{{ disease }}</h2>
+                <p class="confidence">Confidence: {{ confidence }}%</p>
+                <p class="description">{{ description }}</p>
+            </div>
+
+            <a href="/" class="back-btn">← Analyze Another Leaf</a>
+        </div>
+    </div>
+</body>
+</html>
